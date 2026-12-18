@@ -1,23 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:02:52.726Z",
+  "updatedAt": "2026-12-18T11:45:36.376Z",
   "recipes": [
     {
       "id": "yt-VtAgUceIn7Q",
-      "updatedAt": "2026-12-18T11:02:52.726Z",
+      "updatedAt": "2026-12-18T11:45:36.376Z",
       "name": "Orecchiette con sugo di spada e pomodorini",
-      "description": "Ricetta di Cooker Girl: orecchiette pugliesi con pesce spada a cubetti, aglio e pomodorini.",
+      "description": "Ricetta di Cooker Girl: orecchiette pugliesi con pesce spada a cubetti, aglio e pomodorini. Dosi per 4 persone.",
       "section": "primi",
       "ingredients": [
-        "Pesce spada",
-        "Pomodorini",
-        "Aglio",
-        "Vino bianco",
-        "Capperi",
-        "Olive",
-        "Peperoncino (opzionale)",
-        "Prezzemolo",
-        "Orecchiette"
+        "320 g di orecchiette",
+        "300 g di pesce spada",
+        "300 g di pomodorini",
+        "1 spicchio d'aglio",
+        "½ bicchiere di vino bianco",
+        "1 cucchiaio di capperi",
+        "50 g di olive",
+        "Peperoncino q.b. (opzionale)",
+        "Prezzemolo q.b.",
+        "Olio extravergine d'oliva q.b.",
+        "Sale q.b."
       ],
       "prepMinutes": 15,
       "cookingType": "padella",
